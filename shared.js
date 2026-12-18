@@ -32,7 +32,7 @@ ${doodles.filters}
     ${hasToken() ? `<nav class="adminbar"><a href="admin.html">✎ Admin</a><a href="admin.html#new">+ New print</a></nav>` : ''}
   </header>
   <main>${body}</main>
-  <footer><div class="rule"></div>${doodles.squiggle}<p>© ${new Date().getFullYear()} ${esc(config.shopName)}</p></footer>
+  <footer><div class="rule"></div>${doodles.squiggle}<p>© ${new Date().getFullYear()} ${esc(config.shopName)}</p><p class="credit">made by <a href="https://cotoaleksandra.com" target="_blank" rel="noopener">cotoaleksandra.com</a></p></footer>
 </div>`;
 };
 

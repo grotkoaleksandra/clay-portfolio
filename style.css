@@ -144,6 +144,8 @@ button.link { background: none; border: 0; color: inherit; font: inherit; paddin
 
 footer { margin-top: 60px; font-size: 12px; }
 footer .squiggle { width: 160px; display: block; margin: 20px 0 4px; }
+footer .credit { margin: 4px 0 30px; opacity: .6; }
+footer .credit a { color: inherit; }
 
 /* ---------- phones ---------- */
 @media (max-width: 760px) {
