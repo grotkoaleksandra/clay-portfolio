@@ -1,0 +1,78 @@
+[
+  {
+    "id": "sample-sun",
+    "title": "Sun over the hills (sample)",
+    "sizes": [
+      {
+        "name": "A5",
+        "price": 35,
+        "link": ""
+      },
+      {
+        "name": "A4",
+        "price": 55,
+        "link": ""
+      },
+      {
+        "name": "A3",
+        "price": 85,
+        "link": ""
+      }
+    ],
+    "description": "A sample print \u2014 replace me with your own!",
+    "images": [
+      "images/sample-sun.svg"
+    ],
+    "status": "available",
+    "createdAt": 1791832308356
+  },
+  {
+    "id": "sample-cat",
+    "title": "Window cat (sample)",
+    "sizes": [
+      {
+        "name": "A5",
+        "price": 35,
+        "link": ""
+      },
+      {
+        "name": "A4",
+        "price": 55,
+        "link": ""
+      },
+      {
+        "name": "A3",
+        "price": 85,
+        "link": ""
+      }
+    ],
+    "description": "A sample print \u2014 replace me with your own!",
+    "images": [
+      "images/sample-cat.svg"
+    ],
+    "status": "available",
+    "createdAt": 1791832308357
+  },
+  {
+    "id": "sample-flowers",
+    "title": "Little bouquet (sample)",
+    "sizes": [
+      {
+        "name": "A4",
+        "price": 55,
+        "link": ""
+      },
+      {
+        "name": "A3",
+        "price": 85,
+        "link": ""
+      }
+    ],
+    "description": "A sample print \u2014 replace me with your own!",
+    "images": [
+      "images/sample-flowers.svg"
+    ],
+    "status": "available",
+    "createdAt": 1791832308358
+  }
+]
