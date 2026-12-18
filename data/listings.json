@@ -1,78 +1,104 @@
 [
   {
-    "id": "sample-sun",
-    "title": "Sun over the hills (sample)",
+    "id": "pizza",
+    "title": "Pizza",
     "sizes": [
       {
-        "name": "A5",
-        "price": 35,
-        "link": ""
-      },
-      {
-        "name": "A4",
-        "price": 55,
-        "link": ""
-      },
-      {
-        "name": "A3",
-        "price": 85,
+        "name": "na zamówienie",
+        "price": 0,
         "link": ""
       }
     ],
-    "description": "A sample print \u2014 replace me with your own!",
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
     "images": [
-      "images/sample-sun.svg"
+      "images/pizza.jpg"
     ],
     "status": "available",
-    "createdAt": 1791832308356
+    "createdAt": 1797600000000
   },
   {
-    "id": "sample-cat",
-    "title": "Window cat (sample)",
+    "id": "precel",
+    "title": "Precel — brelok",
     "sizes": [
       {
-        "name": "A5",
-        "price": 35,
-        "link": ""
-      },
-      {
-        "name": "A4",
-        "price": 55,
-        "link": ""
-      },
-      {
-        "name": "A3",
-        "price": 85,
+        "name": "na zamówienie",
+        "price": 0,
         "link": ""
       }
     ],
-    "description": "A sample print \u2014 replace me with your own!",
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
     "images": [
-      "images/sample-cat.svg"
+      "images/precel.jpg"
     ],
     "status": "available",
-    "createdAt": 1791832308357
+    "createdAt": 1797599999999
   },
   {
-    "id": "sample-flowers",
-    "title": "Little bouquet (sample)",
+    "id": "piernik",
+    "title": "Piernikowy ludzik",
     "sizes": [
       {
-        "name": "A4",
-        "price": 55,
-        "link": ""
-      },
-      {
-        "name": "A3",
-        "price": 85,
+        "name": "na zamówienie",
+        "price": 0,
         "link": ""
       }
     ],
-    "description": "A sample print \u2014 replace me with your own!",
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
     "images": [
-      "images/sample-flowers.svg"
+      "images/piernik.jpg"
     ],
     "status": "available",
-    "createdAt": 1791832308358
+    "createdAt": 1797599999998
+  },
+  {
+    "id": "bukiet",
+    "title": "Bukiecik",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/bukiet.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999997
+  },
+  {
+    "id": "spaghetti",
+    "title": "Spaghetti — brelok",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/spaghetti.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999996
+  },
+  {
+    "id": "talerzyk",
+    "title": "Mini talerzyk",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/talerzyk.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999995
   }
 ]

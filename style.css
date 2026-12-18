@@ -17,7 +17,7 @@ body {
   color: var(--ink);
   background: var(--bg);
   display: grid;
-  grid-template-columns: 120px 1fr;
+  grid-template-columns: 160px 1fr;
 }
 a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -31,7 +31,7 @@ h3 { font-size: 14px; font-weight: 700; margin: 12px 0 2px; line-height: 1.35; }
 .rule { height: 1px; background: var(--red); opacity: .6; margin: 14px 0; }
 
 /* ---------- side column with logo + vertical text ---------- */
-.side { padding: 28px 0 0 28px; position: sticky; top: 0; height: 100vh; }
+.side { padding: 28px 24px 0 28px; position: sticky; top: 0; height: 100vh; }
 .logo { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
 .logo:hover { text-decoration: none; }
 .logo span { font-family: var(--hand); font-size: 22px; font-weight: 700; line-height: 1; }

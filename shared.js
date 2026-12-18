@@ -4,7 +4,7 @@ import { doodles } from './doodles.js';
 export const esc = (s = '') =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
-export const price = (p) => `${Number(p).toFixed(2).replace('.', ',')} ${esc(config.currency)}`;
+export const price = (p) => Number(p) > 0 ? `${Number(p).toFixed(2).replace('.', ',')} ${esc(config.currency)}` : 'cena na priv';
 
 export const hasToken = () => {
   try { return !!localStorage.getItem('gh-token'); } catch { return false; }
@@ -17,19 +17,19 @@ export const render = (title, body) => {
 ${doodles.filters}
 <aside class="side">
   <a href="./" class="logo">${doodles.logo}<span>${esc(config.shopName)}</span></a>
-  <p class="vertical">${esc(config.tagline)} ✶ ${esc(config.contactEmail)}</p>
+  <p class="vertical">${esc(config.tagline)}${config.instagram ? ` ✶ @${esc(config.instagram)}` : ''}</p>
 </aside>
 <div class="wrap">
   <header>
     <nav class="top">
-      <a href="./">All prints</a><a href="about.html">About</a>
+      <a href="./">Wszystko</a><a href="about.html">O mnie</a>
       <span class="spacer"></span>
       ${config.instagram ? `<a href="https://instagram.com/${esc(config.instagram)}" target="_blank" rel="noopener">Instagram</a>` : ''}
-      <a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a>
-      <a href="cart.html" class="cartbtn">Cart (<span id="cartcount">${cartCount()}</span>)</a>
+      ${config.contactEmail ? `<a href="mailto:${esc(config.contactEmail)}">${esc(config.contactEmail)}</a>` : ''}
+      <a href="cart.html" class="cartbtn">Zamówienie (<span id="cartcount">${cartCount()}</span>)</a>
     </nav>
     <div class="rule"></div>
-    ${hasToken() ? `<nav class="adminbar"><a href="admin.html">✎ Admin</a><a href="admin.html#new">+ New print</a></nav>` : ''}
+    ${hasToken() ? `<nav class="adminbar"><a href="admin.html">✎ Admin</a><a href="admin.html#new">+ Nowa rzecz</a></nav>` : ''}
   </header>
   <main>${body}</main>
   <footer><div class="rule"></div>${doodles.squiggle}<p>© ${new Date().getFullYear()} ${esc(config.shopName)}</p><p class="credit">made by <a href="https://cotoaleksandra.com" target="_blank" rel="noopener">cotoaleksandra.com</a></p></footer>
