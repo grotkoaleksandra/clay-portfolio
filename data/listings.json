@@ -1,7 +1,7 @@
 [
   {
     "id": "spaghetti",
-    "title": "Spaghetti — brelok",
+    "title": "Cynamonki — brelok",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -69,7 +69,7 @@
   },
   {
     "id": "pizza",
-    "title": "Pizza",
+    "title": "Pizza — magnes",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -120,7 +120,7 @@
   },
   {
     "id": "talerzyk",
-    "title": "Mini talerzyk",
+    "title": "Mini talerzyk — magnes",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -137,7 +137,7 @@
   },
   {
     "id": "piernik",
-    "title": "Piernikowy ludzik",
+    "title": "Ciastek",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -154,7 +154,7 @@
   },
   {
     "id": "obiad",
-    "title": "Obiad na talerzyku",
+    "title": "Obiad na talerzyku — magnes",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -205,7 +205,7 @@
   },
   {
     "id": "oczy",
-    "title": "Oczy",
+    "title": "Oczy — magnes",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -222,7 +222,7 @@
   },
   {
     "id": "noze",
-    "title": "Noże",
+    "title": "Noże — magnesy",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -239,7 +239,7 @@
   },
   {
     "id": "galka-oczna",
-    "title": "Gałka oczna",
+    "title": "Gałka oczna — magnes",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -341,7 +341,7 @@
   },
   {
     "id": "burrito",
-    "title": "Burrito — brelok",
+    "title": "Kebab — brelok",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -358,7 +358,7 @@
   },
   {
     "id": "tosty",
-    "title": "Tosty z jajkiem",
+    "title": "Tosty: jajko i awokado, masło orzechowe i banan — magnesy",
     "sizes": [
       {
         "name": "na zamówienie",
@@ -383,7 +383,7 @@
         "link": ""
       }
     ],
-    "description": "Rysunek tuszem. Rysuję też na zamówienie — napisz na Instagramie @aniomalie.",
+    "description": "Rysunek cienkopisem. Rysuję też na zamówienie — napisz na Instagramie @aniomalie.",
     "images": [
       "images/rysunek-lodz.jpg"
     ],
@@ -451,7 +451,7 @@
         "link": ""
       }
     ],
-    "description": "Rysunek tuszem. Rysuję też na zamówienie — napisz na Instagramie @aniomalie.",
+    "description": "Rysunek cienkopisem. Rysuję też na zamówienie — napisz na Instagramie @aniomalie.",
     "images": [
       "images/rysunek-demon.jpg"
     ],
