@@ -18,6 +18,7 @@ body {
   background: var(--bg);
   display: grid;
   grid-template-columns: 160px 1fr;
+  overflow-x: clip; /* keeps the long admin bar from adding a sideways scroll */
 }
 a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -48,7 +49,9 @@ h3 { font-size: 14px; font-weight: 700; margin: 12px 0 2px; line-height: 1.35; }
 .top { display: flex; gap: 24px; flex-wrap: wrap; font-weight: 600; font-size: 14px; align-items: center; }
 .top .spacer { flex: 1; }
 .top a:last-child, .top a[href^="https://instagram"] { font-weight: 400; }
-.adminbar { display: flex; gap: 16px; align-items: center; background: var(--red); color: #fff; padding: 6px 14px; font-size: 13px; }
+.adminbar { display: flex; gap: 16px; align-items: center; background: var(--red); color: #fff; padding: 6px 14px; font-size: 13px; position: relative; }
+/* the red bar runs on past the content, to the right edge of the window */
+.adminbar::after { content: ''; position: absolute; top: 0; bottom: 0; left: 100%; width: 100vw; background: var(--red); }
 .adminbar form { margin-left: auto; }
 .adminbar button { background: none; border: 0; color: #fff; font: inherit; cursor: pointer; }
 

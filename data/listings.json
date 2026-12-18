@@ -1,39 +1,5 @@
 [
   {
-    "id": "palec",
-    "title": "Palec",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/palec.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797600000000
-  },
-  {
-    "id": "obraz-noc",
-    "title": "Obraz: noc",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Obraz. Maluję też na zamówienie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/obraz-noc.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999999
-  },
-  {
     "id": "spaghetti",
     "title": "Spaghetti — brelok",
     "sizes": [
@@ -48,7 +14,7 @@
       "images/spaghetti.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999998
+    "createdAt": 1797600000000
   },
   {
     "id": "precel",
@@ -65,7 +31,7 @@
       "images/precel.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999997
+    "createdAt": 1797599999999
   },
   {
     "id": "stek",
@@ -82,7 +48,7 @@
       "images/stek.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999996
+    "createdAt": 1797599999998
   },
   {
     "id": "babeczka",
@@ -99,7 +65,7 @@
       "images/babeczka.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999995
+    "createdAt": 1797599999997
   },
   {
     "id": "pizza",
@@ -116,7 +82,7 @@
       "images/pizza.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999994
+    "createdAt": 1797599999996
   },
   {
     "id": "patelnia",
@@ -133,7 +99,7 @@
       "images/patelnia.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999993
+    "createdAt": 1797599999995
   },
   {
     "id": "bukiet",
@@ -150,7 +116,7 @@
       "images/bukiet.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999992
+    "createdAt": 1797599999994
   },
   {
     "id": "talerzyk",
@@ -167,7 +133,7 @@
       "images/talerzyk.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999991
+    "createdAt": 1797599999993
   },
   {
     "id": "piernik",
@@ -184,7 +150,7 @@
       "images/piernik.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999990
+    "createdAt": 1797599999992
   },
   {
     "id": "obiad",
@@ -201,7 +167,7 @@
       "images/obiad.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999989
+    "createdAt": 1797599999991
   },
   {
     "id": "popielniczka",
@@ -218,7 +184,7 @@
       "images/popielniczka.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999988
+    "createdAt": 1797599999990
   },
   {
     "id": "kwiatek",
@@ -235,7 +201,7 @@
       "images/kwiatek.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999987
+    "createdAt": 1797599999989
   },
   {
     "id": "oczy",
@@ -252,7 +218,7 @@
       "images/oczy.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999986
+    "createdAt": 1797599999988
   },
   {
     "id": "noze",
@@ -269,126 +235,7 @@
       "images/noze.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999985
-  },
-  {
-    "id": "pieczywo",
-    "title": "Deska z pieczywem",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/pieczywo.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999984
-  },
-  {
-    "id": "niedzielny-obiad",
-    "title": "Niedzielny obiad",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/niedzielny-obiad.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999983
-  },
-  {
-    "id": "burrito",
-    "title": "Burrito — brelok",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/burrito.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999982
-  },
-  {
-    "id": "tosty",
-    "title": "Tosty z jajkiem",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/tosty.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999981
-  },
-  {
-    "id": "rysunek-lodz",
-    "title": "Rysunek: łódź",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Rysunek tuszem. Rysuję też na zamówienie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/rysunek-lodz.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999980
-  },
-  {
-    "id": "deska-sniadaniowa",
-    "title": "Deska śniadaniowa",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/deska-sniadaniowa.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999979
-  },
-  {
-    "id": "oko",
-    "title": "Oko",
-    "sizes": [
-      {
-        "name": "na zamówienie",
-        "price": 0,
-        "link": ""
-      }
-    ],
-    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
-    "images": [
-      "images/oko.jpg"
-    ],
-    "status": "available",
-    "createdAt": 1797599999978
+    "createdAt": 1797599999987
   },
   {
     "id": "galka-oczna",
@@ -405,7 +252,7 @@
       "images/galka-oczna.jpg"
     ],
     "status": "available",
-    "createdAt": 1797599999977
+    "createdAt": 1797599999986
   },
   {
     "id": "paczek",
@@ -420,6 +267,159 @@
     "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
     "images": [
       "images/paczek.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999985
+  },
+  {
+    "id": "palec",
+    "title": "Palec",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/palec.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999984
+  },
+  {
+    "id": "obraz-noc",
+    "title": "Obraz: noc",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Obraz. Maluję też na zamówienie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/obraz-noc.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999983
+  },
+  {
+    "id": "pieczywo",
+    "title": "Deska z pieczywem",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/pieczywo.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999982
+  },
+  {
+    "id": "niedzielny-obiad",
+    "title": "Niedzielny obiad",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/niedzielny-obiad.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999981
+  },
+  {
+    "id": "burrito",
+    "title": "Burrito — brelok",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/burrito.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999980
+  },
+  {
+    "id": "tosty",
+    "title": "Tosty z jajkiem",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/tosty.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999979
+  },
+  {
+    "id": "rysunek-lodz",
+    "title": "Rysunek: łódź",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Rysunek tuszem. Rysuję też na zamówienie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/rysunek-lodz.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999978
+  },
+  {
+    "id": "deska-sniadaniowa",
+    "title": "Deska śniadaniowa",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/deska-sniadaniowa.jpg"
+    ],
+    "status": "available",
+    "createdAt": 1797599999977
+  },
+  {
+    "id": "oko",
+    "title": "Oko",
+    "sizes": [
+      {
+        "name": "na zamówienie",
+        "price": 0,
+        "link": ""
+      }
+    ],
+    "description": "Ręcznie robione z modeliny. Podobną rzecz mogę zrobić specjalnie dla Ciebie — napisz na Instagramie @aniomalie.",
+    "images": [
+      "images/oko.jpg"
     ],
     "status": "available",
     "createdAt": 1797599999976
